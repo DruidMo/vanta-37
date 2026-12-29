@@ -1,6 +1,6 @@
 # vanta-37
 
-[打开下载页面](https://github.com/zhongmospan/vanta-37/releases/latest)
+[打开下载页面](https://github.com/DruidMo/vanta-37/releases/latest)
 
 ## 下载与解压
 
